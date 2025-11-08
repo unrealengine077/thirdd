@@ -1,0 +1,146 @@
+@charset "utf-8";
+	/* Full background image */
+body {
+  	font-family: Arial, sans-serif;
+  	margin: 0;
+  	padding: 0;
+  	background-image: url('bg12a02-3.png');
+  	background-size: cover;
+  	background-position: center;
+  	background-attachment:fixed;
+  	display: flex;
+  	flex-direction: column;
+  	min-height: 100vh;
+}
+
+/* Content container centered and readable */
+main {
+	max-width:1050px;
+  	margin: 40px auto;
+  	background: rgba(255, 255, 255, 0.97); /* transparent white box */
+  	padding: 30px;
+	padding-left:60px;
+	padding-right:60px;
+  	border-radius: 12px;
+  	box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+  	text-align: center;
+	opacity: 1;
+  	transition: opacity 0.5s ease;
+	
+}
+
+.mainborder {
+	text-align:center;
+	width:50%;
+}
+
+main p {
+	font-size:115%;
+	line-height:1.5;
+}
+
+main h1 {
+	font-family:Arial Bold,sans-serif;
+}
+
+.main-intro {
+	font-size:250%;
+	font-weight:bold;
+}
+
+main.fade-out {
+  opacity: 0;
+}
+
+#content {
+  transition: opacity 0.4s ease;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+/* Header */
+header {
+  	background-color: rgba(80, 22, 34, 0.85);
+  	color: #fff;
+  	text-align: center;
+  	padding: 35px 35px;
+  	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header-container {
+  	align-items: center;
+ 	justify-content: space-between;
+  	padding: 0 2vw;
+  	flex-wrap: wrap; /* allows wrapping on smaller screens */
+	text-align:center;
+}
+
+.header-h1 {
+	font-size: clamp(1.2rem, 2vw, 2.4rem); /* scales with screen size */
+  	margin: 0;
+  	color: white;
+	text-align: center;
+	padding: 10px;
+}
+
+.header-h2 {
+	font-size: clamp(0.7rem, 2vw, 1.4rem); /* scales with screen size */
+  	margin: 0;
+  	color: white;
+	text-align: center;
+	padding: 10px;
+}
+
+.logonth {
+  	width: clamp(80px, 12vw, 160px); /* minimum 50px, scales with viewport, max 90px */
+  	height: auto;
+  	margin-right: 15px;
+}
+
+/* Navigation */
+nav {
+  	background-color: rgba(251, 192, 45, 0.95);
+  	display: flex;
+  	justify-content: center;
+  	flex-wrap: wrap;
+  	padding: 10px 0;
+}
+
+nav a {
+ 	color: #000;
+  	text-decoration: none;
+  	font-weight: bold;
+	font-size: 16px;
+	padding:10px;
+}
+
+.nav-link {
+	transition: 0.5s ease;
+}
+
+.nav-link:hover {
+	color: #c62828;
+	font-size: 18px;
+	background-color:rgba(242, 215, 146, 0.95);;
+	padding:12px;
+}
+
+/* Footer */
+footer {
+  	background-color: rgba(80, 22, 34, 0.85);
+  	color: white;
+  	text-align: center;
+  	padding: 15px 0;
+  	margin-top: auto;
+  	font-size: 0.9em;
+}
+
+/* Make sure it's nice on smaller screens */
+@media (max-width : 900px ){
+  	main {
+    	margin: 20px;
+    	padding: 20px;
+  	}
+}

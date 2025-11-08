@@ -1,0 +1,74 @@
+.navbox {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.container {
+  position: relative;
+  width: clamp(100px, 12vw, 200px);
+  height: clamp(100px, 12vw, 200px);
+  overflow: hidden;
+}
+
+.img-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* dark transparent layer above image */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  -webkit-mask-image: url("navbutton test.png");
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: cover;
+  mask-image: url("navbutton test.png");
+  mask-repeat: no-repeat;
+  mask-size: cover;
+}
+
+/* fade and slide text subtly upward */
+.text {
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 0px;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* when hovered */
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.container:hover .text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* optional: image zoom slightly */
+.container:hover .image {
+  transform: scale(0.95);
+}
